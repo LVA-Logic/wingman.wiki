@@ -1,4 +1,4 @@
-## Subjects of Insurance
+### Subjects of Insurance
 When creating a spreadsheet from your data you may see the following error:
 
 `There are Subjects of Insurance that are missing a Subject`
